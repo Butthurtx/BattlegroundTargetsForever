@@ -1,0 +1,82 @@
+# Builds the addon zip for WoW Forever and publishes it as a GitHub release,
+# in the shape WoWUp's GitHub provider reads: a "*-forever.zip" asset whose root
+# holds the BattlegroundTargetsForever/ folder, plus a BigWigs-style release.json
+# with flavor "forever".
+#
+# Run it by pushing a tag (git tag v2.5.3 && git push origin v2.5.3), by creating
+# a release with a new tag on GitHub, or from the Actions tab (Run workflow).
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Tag to release, e.g. v2.5.2a (created on the selected branch if missing)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.event.release.tag_name || github.event.inputs.tag || github.ref_name }}
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      ADDON: BattlegroundTargetsForever
+      TAG: ${{ github.event.release.tag_name || github.event.inputs.tag || github.ref_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read version and interface from the TOC
+        run: |
+          toc="$ADDON/$ADDON.toc"
+          version=$(grep -m1 '^## Version:' "$toc" | sed 's/^## Version:[[:space:]]*//' | tr -d '\r')
+          interface=$(grep -m1 '^## Interface:' "$toc" | sed 's/^## Interface:[[:space:]]*//' | tr -d '\r' | cut -d, -f1 | tr -d ' ')
+          [ -n "$version" ] && [ -n "$interface" ] || { echo "TOC is missing Version or Interface"; exit 1; }
+          if [ "${TAG#v}" != "$version" ]; then
+            echo "::warning::Tag $TAG does not match TOC version $version"
+          fi
+          echo "VERSION=$version" >> "$GITHUB_ENV"
+          echo "INTERFACE=$interface" >> "$GITHUB_ENV"
+          echo "ZIP=$ADDON-$version-forever.zip" >> "$GITHUB_ENV"
+
+      - name: Build zip and release.json
+        run: |
+          mkdir -p dist
+          git archive --format=zip -9 -o "dist/$ZIP" HEAD "$ADDON/"
+          # the zip must hold exactly one top-level folder, the addon itself
+          tops=$(unzip -Z1 "dist/$ZIP" | cut -d/ -f1 | sort -u)
+          [ "$tops" = "$ADDON" ] || { echo "Unexpected zip root: $tops"; exit 1; }
+          cat > dist/release.json <<JSON
+          {
+            "releases": [
+              {
+                "name": "$ADDON",
+                "version": "$VERSION",
+                "filename": "$ZIP",
+                "nolib": false,
+                "metadata": [ { "flavor": "forever", "interface": $INTERFACE } ]
+              }
+            ]
+          }
+          JSON
+          cat dist/release.json
+          ls -lh dist
+
+      - name: Publish the release
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" "dist/$ZIP" dist/release.json --clobber
+          else
+            gh release create "$TAG" "dist/$ZIP" dist/release.json \
+              --target "$GITHUB_SHA" \
+              --title "Battleground Targets Forever $VERSION" \
+              --notes "WoW Forever (interface $INTERFACE). Install with WoWUp: Get Addons → Install from URL → https://github.com/${{ github.repository }}  ·  Manual: unzip $ZIP into World of Warcraft\\_forever_\\Interface\\AddOns\\"
+          fi

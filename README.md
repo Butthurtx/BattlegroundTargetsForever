@@ -8,10 +8,21 @@ Based on BlitzFramesTwo by Miracle.
 
 ## Встановлення / Installation
 
-1. Натисни **Code → Download ZIP** / Click **Code → Download ZIP**.
-2. Розпакуй архів і скопіюй папку `BattlegroundTargetsForever` (ту, що всередині) у  
-   Unzip and copy the inner `BattlegroundTargetsForever` folder into  
-   `World of Warcraft\_forever_\Interface\AddOns\`
+### Через WoWUp (рекомендовано) / With WoWUp (recommended)
+
+Потрібен WoWUp 2.24 або новіший (підтримка WoW Forever). / Requires WoWUp 2.24 or newer (WoW Forever support).
+
+1. У WoWUp вибери клієнт **WoW Forever**. / In WoWUp, select the **WoW Forever** client.
+2. **Get Addons → Install from URL** і встав / and paste:  
+   `https://github.com/Butthurtx/BattlegroundTargetsForever`
+3. **Import → Install**. Оновлення WoWUp підтягуватиме сам. / WoWUp will pick up updates by itself.
+
+### Вручну / Manually
+
+1. Завантаж `BattlegroundTargetsForever-…-forever.zip` з [останнього релізу](https://github.com/Butthurtx/BattlegroundTargetsForever/releases/latest). /  
+   Download `BattlegroundTargetsForever-…-forever.zip` from the [latest release](https://github.com/Butthurtx/BattlegroundTargetsForever/releases/latest).
+2. Розпакуй у / Unzip into `World of Warcraft\_forever_\Interface\AddOns\`  
+   (має вийти / you should get `…\AddOns\BattlegroundTargetsForever\BattlegroundTargetsForever.toc`).
 3. Перезапусти гру або зроби `/reload` / Restart the game or `/reload`.
 
 Налаштування: `/btf` або кнопка на мінікарті / Settings: `/btf` or the minimap button.
