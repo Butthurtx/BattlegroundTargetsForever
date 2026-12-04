@@ -1,0 +1,12 @@
+<Bindings>
+	<!-- Cycle Enemies Up / Down (Non Mouseover), in Blizzard's Key Bindings under
+	     BlitzFramesTwo in the AddOns category (author, 2026-09-30): the client keeps the keys and asks
+	     before a key changes hands. Pressed here they do nothing; while the
+	     battleground bars are up, the addon puts each key on the bars' own cycle
+	     button (Settings/Bindings.lua reads them, Targets/Commands.lua applies). -->
+	<Binding name="BLITZFRAMESTWOBETA_CYCLEUP" header="BLITZFRAMESTWOBETA" category="ADDONS"></Binding>
+	<Binding name="BLITZFRAMESTWOBETA_CYCLEDOWN" category="ADDONS"></Binding>
+	<Binding name="BLITZFRAMESTWOBETA_TOGGLEDISPELLABLE" category="ADDONS">
+		BlitzBetaCore:ToggleDispellableAuras()
+	</Binding>
+</Bindings>

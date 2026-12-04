@@ -1,0 +1,2078 @@
+{
+  "group": "combat_icon",
+  "policy": "Existing BC3 BLP 64px icons/128px padded icons; exactly four user-supplied PaperPing64 assets retain original pixels in lossless RGBA32 TGA RLE, enforced by the named validator allowlist",
+  "assets": [
+    {
+      "file": "Targets/Textures/CharacterIcons/DeathKnight.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/DemonHunter.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Druid.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Evoker.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Hunter.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Mage.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Monk.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Paladin.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Priest.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Rogue.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Shaman.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Warlock.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/CharacterIcons/Warrior.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px canvas retains detail inside the existing 1/1.7 character-icon crop"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjCrystalDeephaul.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjDeath.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjFlagAlliance.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjFlagHorde.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjFlagNeutral.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjOrbBlue.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjOrbGreen.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjOrbOrange.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/LegacyObjOrbPurple.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjCrystalDeephaul.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjDeath.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjFlagAlliance.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjFlagHorde.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjFlagNeutral.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjOrbBlue.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjOrbGreen.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjOrbOrange.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/ObjOrbPurple.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassDeathKnight.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassDemonHunter.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassDruid.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassEvoker.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassHunter.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassMage.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassMonk.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassPaladin.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassPriest.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassRogue.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassShaman.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassWarlock.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperClassWarrior.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjCrystalDeephaul.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjDeath.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjFlagAlliance.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjFlagHorde.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjFlagNeutral.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjOrbBlue.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjOrbGreen.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjOrbOrange.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperObjOrbPurple.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDeathKnightBlood.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDeathKnightFrost.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDeathKnightUnholy.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDemonHunterDevourer.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDemonHunterHavoc.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDemonHunterVengeance.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDruidBalance.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDruidFeral.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDruidGuardian.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecDruidRestoration.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecEvokerAugmentation.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecEvokerDevastation.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecEvokerPreservation.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecHunterBeastMastery.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecHunterMarksmanship.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecHunterSurvival.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecMageArcane.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecMageFire.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecMageFrost.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecMonkBrewmaster.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecMonkMistweaver.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecMonkWindwalker.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecPaladinHoly.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecPaladinProtection.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecPaladinRetribution.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecPriestDiscipline.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecPriestHoly.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecPriestShadow.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecRogueAssassination.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecRogueOutlaw.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecRogueSubtlety.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecShamanElemental.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecShamanEnhancement.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecShamanRestoration.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecWarlockAffliction.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecWarlockDemonology.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecWarlockDestruction.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecWarriorArms.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecWarriorFury.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperSpecWarriorProtection.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassDeathKnight.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassDemonHunter.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassDruid.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassEvoker.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassHunter.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassMage.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassMonk.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassPaladin.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassPriest.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassRogue.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassShaman.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassWarlock.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonClassWarrior.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDeathKnightBlood.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDeathKnightFrost.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDeathKnightUnholy.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDemonHunterDevourer.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDemonHunterHavoc.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDemonHunterVengeance.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDruidBalance.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDruidFeral.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDruidGuardian.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecDruidRestoration.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecEvokerAugmentation.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecEvokerDevastation.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecEvokerPreservation.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecHunterBeastMastery.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecHunterMarksmanship.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecHunterSurvival.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecMageArcane.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecMageFire.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecMageFrost.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecMonkBrewmaster.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecMonkMistweaver.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecMonkWindwalker.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecPaladinHoly.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecPaladinProtection.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecPaladinRetribution.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecPriestDiscipline.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecPriestHoly.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecPriestShadow.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecRogueAssassination.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecRogueOutlaw.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecRogueSubtlety.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecShamanElemental.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecShamanEnhancement.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecShamanRestoration.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecWarlockAffliction.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecWarlockDemonology.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecWarlockDestruction.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecWarriorArms.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecWarriorFury.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PolygonSpecWarriorProtection.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/DispelMagicIntellect.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/DispelMagicRejuvenation.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/DispelMagicRenew.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/DispelMagicShield.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1003600.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1016245.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1030095.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1033478.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1033909.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1109118.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1118739.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1247264.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1247265.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132092.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132111.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132114.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132115.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132118.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132121.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132122.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132134.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132153.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132154.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132155.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132193.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132219.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1322720.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132276.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132290.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132298.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132310.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132316.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132320.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132337.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132341.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132347.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132355.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132368.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/132776.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/134153.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/134206.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/134325.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/134400.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135433.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135770.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135773.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135775.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135782.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135783.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135795.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135810.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135834.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135836.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135840.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135842.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135846.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135848.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135860.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135873.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135886.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135904.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135920.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135932.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135936.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135940.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135942.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135944.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135953.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135963.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/135997.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136013.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136022.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136041.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136048.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136052.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136071.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136081.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136085.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136089.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136090.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136091.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136096.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136100.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136135.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136138.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136145.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136172.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136175.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136183.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136184.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136186.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136206.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136207.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136224.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/136228.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1376040.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1380367.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1380368.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1385911.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1390947.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1394891.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1396974.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1408833.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1412207.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1418287.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1467588.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1698698.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1717715.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/1723987.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/2027853.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236153.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236179.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236209.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236214.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236247.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236264.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236270.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236286.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236312.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/236316.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237185.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237522.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237524.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237537.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237542.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237568.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237569.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237579.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/237581.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/2447782.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/252995.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/332402.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4067368.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/443394.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/451165.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4511811.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4511812.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4554354.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/458720.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/461112.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/461113.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4622454.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4622455.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4622456.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4622477.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/462650.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4630453.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4630467.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/463560.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/464484.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4667421.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/4667427.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/5061347.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/5198700.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/5199621.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/5199632.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/5199633.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/5199639.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/524794.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/524795.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/538515.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/538558.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/538770.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/571553.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/571559.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/572035.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/6035307.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/606550.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/607852.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/607853.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/607865.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/608951.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/608952.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/608953.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/613535.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/627487.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/628134.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/629534.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/642414.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/644378.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/7455385.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/7514188.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/7514191.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/7554172.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/775461.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/Icons/947554.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/Blizzard/TankShield.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/RoleIconPaperBlank.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px role tile retains native arena medallion padding"
+    },
+    {
+      "file": "Textures/RoleIconPaperDamage.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px role tile retains native arena medallion padding"
+    },
+    {
+      "file": "Textures/RoleIconPaperHealer.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px role tile retains native arena medallion padding"
+    },
+    {
+      "file": "Textures/RoleIconPaperHealerRed.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px role tile retains native arena medallion padding"
+    },
+    {
+      "file": "Textures/RoleIconPaperTank.blp",
+      "width": 128,
+      "height": 128,
+      "canvas_reason": "128px role tile retains native arena medallion padding"
+    },
+    {
+      "file": "Textures/TeamTargetDiamond2.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Textures/TrinketArtMedallionV1.blp",
+      "width": 64,
+      "height": 64,
+      "canvas_reason": "64px individual combat icon"
+    },
+    {
+      "file": "Targets/Textures/PaperPingAttack.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "canvas_reason": "64px optical panel on common476px source crop",
+      "variant": "User revised paper tile"
+    },
+    {
+      "file": "Targets/Textures/PaperPingWarning.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "canvas_reason": "64px optical panel on common476px source crop",
+      "variant": "User revised paper tile"
+    },
+    {
+      "file": "Targets/Textures/PaperPingOnMyWay.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "canvas_reason": "64px optical panel on common476px source crop",
+      "variant": "User revised paper tile"
+    },
+    {
+      "file": "Targets/Textures/PaperPingAssist.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "canvas_reason": "64px optical tile;transparentoutergutters removed;fullheight native frame",
+      "variant": "User tile with optical canvas fit"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+## Interface: 16001
+## Title: Battleground Targets Forever
+## Notes: Battleground PvP frames for WoW Forever (based on BlitzFramesTwo by Miracle). Raid frames are used in battlegrounds only.
+## Notes-deDE: PvP-Anzeigen für die Schlachtfelder von WoW Forever: gegnerische und verbündete Leisten, Schlachtzugsfenster und Auren auf Namensplaketten.
+## Notes-frFR: Cadres JcJ pour les champs de bataille de WoW Forever : barres ennemies et alliées, cadres de raid et auras des barres d’info.
+## Notes-esES: Marcos JcJ para los campos de batalla de WoW Forever: barras enemigas y aliadas, marcos de banda y auras en placas de nombre.
+## Notes-esMX: Marcos JcJ para los campos de batalla de WoW Forever: barras enemigas y aliadas, marcos de banda y auras en placas de nombre.
+## Notes-itIT: Riquadri PvP per i campi di battaglia di WoW Forever: barre nemiche e alleate, riquadri incursione e aure sulle barre dei nomi.
+## Notes-ptBR: Quadros JxJ para os campos de batalha de WoW Forever: barras inimigas e aliadas, quadros de raide e auras nas placas de nome.
+## Notes-ruRU: Панели PvP для полей боя WoW Forever: панели противников и союзников, рейдовые рамки и эффекты на индикаторах.
+## Notes-koKR: WoW Forever 전장용 PvP 프레임: 적과 아군 바, 공격대 프레임, 이름표 효과.
+## Notes-zhCN: WoW Forever战场PvP框体：敌方与友方条、团队框体和姓名板光环。
+## Notes-zhTW: WoW Forever戰場PvP框架：敵方與友方條、團隊框架與名條光環。
+## Author: Miracle (BlitzFramesTwo); personal WoW Forever edition
+## Version: 2.5.2a
+## RequiredDeps: Blizzard_AuraContainer, Blizzard_UnitFrame
+## SavedVariables: BlitzFramesTwoForeverDB, BlitzFramesTwoForeverRuntime, BlitzFramesTwoForeverLanguage, BattlegroundTargetsForeverDebug
+## AddonCompartmentFunc: BlitzBetaCore_OpenCompartment
+
+Libs/LibStub/LibStub.lua
+Libs/CallbackHandler-1.0/CallbackHandler-1.0.lua
+Libs/LibSharedMedia-3.0/LibSharedMedia-3.0.lua
+Media/Register.lua
+Bootstrap.lua
+Runtime/Names.lua
+Settings/RuntimeState.lua
+Runtime/Preparation.lua
+Runtime/Clock.lua
+Runtime/LossOfControl.lua
+Data/StaticArt.lua
+API/Registry.lua
+Settings/NameplateSections.lua
+Settings/ShippedProfile.lua
+Settings/Store.lua
+Settings/Bindings.lua
+Runtime/Scheduler.lua
+Runtime/Debt.lua
+Data/Entities.lua
+Settings/Driver.lua
+UI/Locale.lua
+UI/Locales/deDE.lua
+UI/Locales/frFR.lua
+UI/Locales/esES.lua
+UI/Locales/ukUA.lua
+UI/Fonts.lua
+Runtime/FontRequests.lua
+UI/MenuFonts.lua
+UI/MenuFitting.lua
+UI/Sounds.lua
+Runtime/FeedbackMotion.lua
+UI/Motion.lua
+UI/MenuScopes.lua
+UI/MenuText.lua
+UI/MenuScene.lua
+UI/MenuLabels.lua
+UI/MenuEntry.lua
+UI/Tabs.lua
+UI/Headers.lua
+UI/Minimal.lua
+UI/Shell.lua
+UI/Chrome.lua
+UI/NativeBindings.lua
+UI/NativeOptions.lua
+UI/Home.lua
+UI/LanguageSetup.lua
+UI/OrnateAtlas.lua
+UI/Ornate.lua
+UI/TargetsSheet.lua
+UI/NameplatesSheet.lua
+UI/RaidFramesSheet.lua
+UI/RaidFramesPreview.lua
+UI/NameplatePreview.lua
+UI/TestButton.lua
+UI/TestResize.lua
+UI/TestPanel.lua
+UI/Details.lua
+UI/MediaPicker.lua
+UI/Profiles.lua
+UI/VenueMedia.lua
+Runtime/Environment.lua
+Runtime/Lockdown.lua
+Runtime/Planner.lua
+Runtime/Events.lua
+Lifecycle/Ready.lua
+Map/Map.lua
+Targets/Init.lua
+Runtime/Fonts.lua
+Runtime/StatusBarMaterials.lua
+Targets/Text.lua
+Targets/Art.lua
+Targets/Motion.lua
+Targets/Positioning.lua
+Targets/Provider.lua
+Targets/Descriptor.lua
+Targets/UI/Previews.lua
+Targets/UI/Options.lua
+Targets/Bootstrap.lua
+Targets/Bars.lua
+Targets/Commands.lua
+Effects/Client.lua
+Effects/Roles.lua
+Effects/Vitals.lua
+Effects/Death.lua
+Effects/TeamTargets.lua
+Effects/Range.lua
+Effects/FlagClock.lua
+Effects/Objectives.lua
+Effects/TestMode.lua
+Plates/IconBase.lua
+Plates/Countdown.lua
+Plates/AuraIcon.lua
+Plates/Widgets.lua
+Plates/Sample.lua
+Plates/AuraSamples.lua
+Plates/Auras.lua
+Plates/Surface.lua
+Plates/TargetIndicator.lua
+Plates/Roles.lua
+Plates/NativeAuras.lua
+Plates/NativeAuraCVars.lua
+Plates/Showcase.lua
+Nameplates/Schema.lua
+Nameplates/Descriptor.lua
+Nameplates/UI/Options.lua
+Nameplates/Bootstrap.lua
+RaidFrames/Venues.lua
+RaidFrames/Descriptor.lua
+RaidFrames/Defaults.lua
+RaidFrames/Layout.lua
+RaidFrames/Objectives.lua
+RaidFrames/Auras.lua
+RaidFrames/LossOfControl.lua
+RaidFrames/Material.lua
+RaidFrames/Power.lua
+RaidFrames/Prediction.lua
+RaidFrames/Motion.lua
+RaidFrames/Renderer.lua
+RaidFrames/Positioning.lua
+RaidFrames/Samples.lua
+RaidFrames/Showcase.lua
+RaidFrames/NativeFrames.lua
+RaidFrames/UI/Options.lua
+RaidFrames/UI/ReloadPrompt.lua
+RaidFrames/Bootstrap.lua
+RaidFrames/Sorting.lua
+RaidFrames/Selection.lua
+RaidFrames/Tooltips.lua
+RaidFrames/Runtime.lua
+Targets/EnemyAuras.lua
+Runtime/DuelBanner.lua
+

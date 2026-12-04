@@ -1,0 +1,3 @@
+local _, core = ...
+local module = core.modules.raidframes
+module.registration = core.facade:RegisterAddon(module.descriptor)

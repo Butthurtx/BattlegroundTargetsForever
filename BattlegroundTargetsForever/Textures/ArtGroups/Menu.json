@@ -1,0 +1,630 @@
+{
+  "group": "menu_ui",
+  "policy": "Lossless TGA RLE when smaller; original dimensions and RGBA retained",
+  "assets": [
+    {
+      "file": "Textures/Blizzard/MinimapBorder.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Blizzard/MinimapHighlight.tga",
+      "width": 32,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Blizzard/MinimapIcon.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Blizzard/TooltipBorder.tga",
+      "width": 128,
+      "height": 16,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/AshmanesFall.tga",
+      "width": 1920,
+      "height": 1080,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/FocusMask.tga",
+      "width": 1024,
+      "height": 1024,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/GrizzlyHills.tga",
+      "width": 1920,
+      "height": 1080,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Hallowfall.tga",
+      "width": 1920,
+      "height": 1080,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Landscape.tga",
+      "width": 1920,
+      "height": 1080,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/LandscapeClear.tga",
+      "width": 1920,
+      "height": 1080,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/Field.tga",
+      "width": 1024,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/NavigationKnobOff.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/NavigationKnobOn.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/NavigationRegularTrackOff.tga",
+      "width": 256,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/NavigationRegularTrackOn.tga",
+      "width": 256,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/NavigationScrim.tga",
+      "width": 1024,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RectangleToggleKnobOff.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RectangleToggleKnobOn.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RectangleToggleTrackOff.tga",
+      "width": 256,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RectangleToggleTrackOn.tga",
+      "width": 256,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RegularCompactOff.tga",
+      "width": 128,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RegularCompactOn.tga",
+      "width": 128,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RegularCompactWideOff.tga",
+      "width": 128,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RegularCompactWideOn.tga",
+      "width": 128,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RegularToggleOff.tga",
+      "width": 128,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RegularToggleOn.tga",
+      "width": 128,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RegularToggleWideOff.tga",
+      "width": 128,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/RegularToggleWideOn.tga",
+      "width": 128,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/ResizeAction.tga",
+      "width": 2048,
+      "height": 2048,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/Rule.tga",
+      "width": 1024,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/Scrim.tga",
+      "width": 1024,
+      "height": 2048,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/SliderFill.tga",
+      "width": 1024,
+      "height": 16,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/SliderKnob.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/SliderTrack.tga",
+      "width": 1024,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/SwitchLayout.tga",
+      "width": 2048,
+      "height": 1024,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/Test.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/TwinPillActive.tga",
+      "width": 512,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/TwinPillInactive.tga",
+      "width": 512,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/TwinPillOutline.tga",
+      "width": 2169,
+      "height": 725,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/bar-appearance-brush.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/bar-options-gear.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/enable-bars-minimal.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/epic-crossed-swords.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/live-preview-eye.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/name-spec-t.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/ping-assist-reticle.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/sizing-diamond.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Minimal/use-enemy-duplicate.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Ornate/Divider.tga",
+      "width": 256,
+      "height": 1024,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Ornate/Fill.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Ornate/Gear.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Ornate/Help.tga",
+      "width": 1024,
+      "height": 512,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Ornate/Options.tga",
+      "width": 512,
+      "height": 512,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Ornate/Preview.tga",
+      "width": 1024,
+      "height": 1024,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Ornate/Sizes.tga",
+      "width": 512,
+      "height": 512,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/PreviewFocusMask.tga",
+      "width": 512,
+      "height": 512,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/PreviewLandscape.tga",
+      "width": 1920,
+      "height": 1080,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/Ulduar.tga",
+      "width": 1672,
+      "height": 941,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/close.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_deDE.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_enUS.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_esES.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_esMX.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_frFR.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_itIT.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_koKR.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_ptBR.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_ruRU.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_zhCN.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/lang_name_zhTW.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/nav_glow.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/nav_keybindings.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/nav_line.tga",
+      "width": 1024,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/nav_nameplates.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/nav_profiles.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/nav_raidframes.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/nav_targets.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_BR.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_CN.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_DE.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_ES.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_FR.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_IT.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_KR.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_MX.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_RU.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_TW.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_lang_UK.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_minimap_hidden.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_minimap_shown.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_scale.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_volume_high.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_volume_low.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/Home/util_volume_off.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/PanelBG_16x9_RGBA.tga",
+      "width": 2048,
+      "height": 1150,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/RevealChevron.tga",
+      "width": 32,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/SliderGlow.tga",
+      "width": 584,
+      "height": 56,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/SliderTrack.tga",
+      "width": 560,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/SubTabRoundMask.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/SubTabShade.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/TabRoundMask.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/TabShade.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/ToggleGlow.tga",
+      "width": 92,
+      "height": 56,
+      "format": "TGA_RLE_RGBA8"
+    },
+    {
+      "file": "Textures/ToggleKnob.tga",
+      "width": 32,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8"
+    }
+  ]
+}

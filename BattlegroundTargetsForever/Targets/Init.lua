@@ -1,0 +1,3 @@
+-- Cold private module tables; no frames or runtime activation.
+local _, private = ...
+private.modules = { targets = {}, nameplates = {}, raidframes = {} }

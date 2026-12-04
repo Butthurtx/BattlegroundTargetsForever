@@ -1,0 +1,1070 @@
+{
+  "group": "other_art",
+  "policy": "Original-sized lossless bar/frame/mask/border/glow art plus unchanged BC1 stealth; all images tracked",
+  "assets": [
+    {
+      "file": "RaidFrames/Textures/BarPaperFillBottomBaked.tga",
+      "width": 512,
+      "height": 256,
+      "format": "TGA_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "RaidFrames/Textures/PaperCentreLight.tga",
+      "width": 256,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "RaidFrames/Textures/PaperGlow.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "RaidFrames/Textures/PaperGlowTight.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "RaidFrames/Textures/PaperRimThin.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/AbsorbGlassEdge.tga",
+      "width": 32,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/AbsorbInnerGlow.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarAngledLighting.tga",
+      "width": 512,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarBevelGlow.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarBevelMask.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarBevelRim.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarBottomLighting.tga",
+      "width": 512,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarEdgeFeatherGuard.tga",
+      "width": 128,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarEdgeFeatherGuardLeft.tga",
+      "width": 128,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarFillSmooth.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarGlow.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarPaperDetailMask.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarPaperFill.tga",
+      "width": 512,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarPowerMask.tga",
+      "width": 256,
+      "height": 8,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarRoundMask.tga",
+      "width": 256,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/BarRoundRim.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/DeathKnight.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/DemonHunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Druid.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Evoker.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Hunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Mage.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Monk.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Paladin.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Priest.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Rogue.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Shaman.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Warlock.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/CharacterPaper/Warrior.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/DeathKnight.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/DemonHunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Druid.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Evoker.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Hunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Mage.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Monk.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Paladin.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Priest.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Rogue.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Shaman.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Warlock.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ClassBars/Warrior.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ColumnShadeSlice12.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ColumnShadeSlice16.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ColumnShadeSlice20.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ColumnShadeSlice24.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ColumnShadeSlice28.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ColumnShadeSlice32.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ColumnShadeSlice40.tga",
+      "width": 160,
+      "height": 160,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ColumnShadeSlice48.tga",
+      "width": 192,
+      "height": 192,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/HeadingUnderline.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjTimerBacking.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/DeathKnight.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/DemonHunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Druid.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Evoker.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Hunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Mage.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Monk.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Paladin.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Priest.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Rogue.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Shaman.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Warlock.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectPaper/Warrior.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/ObjectiveGlow.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/DeathKnight.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/DemonHunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Druid.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Evoker.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Hunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Mage.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Monk.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Paladin.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Priest.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Rogue.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Shaman.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Warlock.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentCharacters/Warrior.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/DeathKnight.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/DemonHunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Druid.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Evoker.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Hunter.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Mage.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Monk.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Paladin.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Priest.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Rogue.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Shaman.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Warlock.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Targets/Textures/TransparentObjects/Warrior.tga",
+      "width": 1024,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/Blizzard/IconAlert.tga",
+      "width": 128,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_sheet",
+      "usage": "inactive compatibility artwork"
+    },
+    {
+      "file": "Textures/Blizzard/RaidHealthFill.tga",
+      "width": 32,
+      "height": 32,
+      "format": "TGA_RLE_RGBA8",
+      "category": "bar_art",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/Blizzard/SpellAlert/ProcLoop.tga",
+      "width": 1024,
+      "height": 512,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_animation_sheet",
+      "usage": "inactive compatibility artwork"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/blue.blp",
+      "width": 128,
+      "height": 128,
+      "format": "BLP2_DXT5_MIPMAP",
+      "category": "icon_decoration",
+      "usage": "mipmapped live/selectable icon border"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/blue.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/circle-blue.blp",
+      "width": 128,
+      "height": 128,
+      "format": "BLP2_DXT5_MIPMAP",
+      "category": "icon_decoration",
+      "usage": "mipmapped live/selectable icon border"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/circle-blue.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/green.blp",
+      "width": 128,
+      "height": 128,
+      "format": "BLP2_DXT5_MIPMAP",
+      "category": "icon_decoration",
+      "usage": "mipmapped live/selectable icon border"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/green.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/orange.blp",
+      "width": 128,
+      "height": 128,
+      "format": "BLP2_DXT5_MIPMAP",
+      "category": "icon_decoration",
+      "usage": "mipmapped live/selectable icon border"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/orange.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/purple.blp",
+      "width": 128,
+      "height": 128,
+      "format": "BLP2_DXT5_MIPMAP",
+      "category": "icon_decoration",
+      "usage": "mipmapped live/selectable icon border"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/purple.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/red.blp",
+      "width": 128,
+      "height": 128,
+      "format": "BLP2_DXT5_MIPMAP",
+      "category": "icon_decoration",
+      "usage": "mipmapped live/selectable icon border"
+    },
+    {
+      "file": "Textures/Blizzard/User/AuraBlitzGlow/red.tga",
+      "width": 128,
+      "height": 128,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/Blizzard/White.tga",
+      "width": 8,
+      "height": 8,
+      "format": "TGA_RLE_RGBA8",
+      "category": "shared_primitive",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/CooldownGoldCircle.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/CooldownGoldSkin.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/DRCorner.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/DRCornerRim.tga",
+      "width": 256,
+      "height": 256,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/IconCircleFrame.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/IconCircleMask.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/IconRoundMask.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/IconSkinFrame.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/IconSkinMask.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/PlateBorderCircleBold.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/PlateBorderCircleGlow.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/PlateBorderCircleLine.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/PlateBorderGlow.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/PlateBorderLine.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "icon_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/SelectionBGBevelHalo.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/SelectionBGBevelRimMedium.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/SelectionBGRoundHalo.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/SelectionBGRoundRimMedium.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/SelectionContinuousHalo.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    },
+    {
+      "file": "Textures/SelectionContinuousRimMedium.tga",
+      "width": 64,
+      "height": 64,
+      "format": "TGA_RLE_RGBA8",
+      "category": "frame_decoration",
+      "usage": "bundled live/selectable art"
+    }
+  ]
+}
