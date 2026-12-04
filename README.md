@@ -10,7 +10,7 @@ Based on BlitzFramesTwo by Miracle.
 
 ### Через WoWUp (рекомендовано) / With WoWUp (recommended)
 
-Потрібен WoWUp 2.24 або новіший (підтримка WoW Forever). / Requires WoWUp 2.24 or newer (WoW Forever support).
+Встанови [WoWUp](https://wowup.io/) 2.24 або новіший (підтримка WoW Forever). / Install [WoWUp](https://wowup.io/) 2.24 or newer (WoW Forever support).
 
 1. У WoWUp вибери клієнт **WoW Forever**. / In WoWUp, select the **WoW Forever** client.
 2. **Get Addons → Install from URL** і встав / and paste:  
