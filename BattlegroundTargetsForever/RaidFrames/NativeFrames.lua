@@ -62,23 +62,6 @@ function Native:SetDuelFade(on)
     end
 end
 
--- What the stock layout runs on its own after a loading screen, asked for
--- by name: a duel ends without one, so the returned containers are laid
--- out again here (each call only where this client has it).
-local function Relayout(frame)
-    if InCombatLockdown() or type(frame)~="table" then return end
-    for _,method in ipairs({"ApplySystemAnchor","TryUpdate","UpdateLayout","Layout","RefreshMembers"}) do
-        if type(frame[method])=="function" then pcall(frame[method],frame) end
-    end
-    for _,name in ipairs({"CompactRaidFrameContainer_TryUpdate","CompactRaidFrameManager_UpdateContainerBounds",
-        "CompactRaidFrameManager_UpdateShown","CompactPartyFrame_UpdateVisibility"}) do
-        local fn=_G[name]
-        if type(fn)=="function" then
-            if name:find("Manager") then pcall(fn,CompactRaidFrameManager) else pcall(fn,frame) end
-        end
-    end
-end
-
 -- Duel diagnostics: where a container stands (first anchor).
 local function Where(frame)
     local ok,point,relative,relativePoint,x,y=pcall(frame.GetPoint,frame,1)
@@ -96,7 +79,9 @@ function Native:Update(enabled)
     -- Battleground Targets Forever: in a duel the stock containers go to the
     -- hidden host exactly as in a battleground (so nothing of theirs shows,
     -- other addons' pieces included); the fade also covers icons pinned to
-    -- them from outside (MiniAuras). Returning them, they are laid out again.
+    -- them from outside (MiniAuras). Returning them, only their anchors are
+    -- put back: calling the stock layout from here tainted the stock unit
+    -- frames (secret-value errors in CompactUnitFrame), so it is never called.
     local duel=enabled and core.duelActive and module.Layout:SizeProfile()=="duel"
     self:SetDuelFade(duel)
     local intent={};self.intent=intent
@@ -108,7 +93,6 @@ function Native:Update(enabled)
             self.leases[item.key]=nil
             held.frame:SetParent(held.parent)
             RestorePoints(held.frame,held.points)
-            Relayout(held.frame)
             local frame,points,key,was=held.frame,held.points,item.key,held.duel
             if was then Trace("native %s returned at %s", key, Where(frame)) end
             -- The stock layout may run once more on its next frames.
@@ -116,7 +100,6 @@ function Native:Update(enabled)
                 C_Timer.After(delay,function()
                     if self.leases[key] then return end
                     RestorePoints(frame,points)
-                    Relayout(frame)
                     if was and delay==1 then Trace("native %s after 1s at %s", key, Where(frame)) end
                 end)
             end
