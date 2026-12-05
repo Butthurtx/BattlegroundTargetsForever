@@ -146,6 +146,7 @@ RaidFrames/Sorting.lua
 RaidFrames/Selection.lua
 RaidFrames/Tooltips.lua
 RaidFrames/Runtime.lua
+RaidFrames/Specs.lua
 Targets/EnemyAuras.lua
 Runtime/DuelBanner.lua
 
