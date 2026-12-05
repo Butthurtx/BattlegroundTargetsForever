@@ -28,7 +28,7 @@ module.descriptor = {
               validate = "stringChoice", choices = { "tall", "wide" },
               export = true, affectsDemand = false, affectsGeometry = true },
             { path = "raidframes.common.showRoleIcons", type = "enum", default = "small",
-              validate = "stringChoice", choices = { "none", "small", "large" },
+              validate = "stringChoice", choices = { "none", "small", "large", "spec" },
               export = true, affectsDemand = false, affectsGeometry = false },
             { path = "raidframes.common.powerMode", type = "enum", default = "healer",
               validate = "stringChoice", choices = { "none", "healer", "all" },

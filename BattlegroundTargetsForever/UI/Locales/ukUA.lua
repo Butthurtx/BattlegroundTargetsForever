@@ -248,6 +248,7 @@ private.facade.Locale:Provide("ukUA", function() return {
         ["Mousewheel already assigned to cycling globally"] = "Коліщатко миші вже призначено для глобального перемикання цілей.",
         ["Small"] = "Малі",
         ["Large"] = "Великі",
+        ["Spec"] = "Спек",
         ["Role Icons"] = "Значки ролей",
         ["Class Art Type"] = "Тип зображення класу",
         ["Text Position"] = "Розташування тексту",

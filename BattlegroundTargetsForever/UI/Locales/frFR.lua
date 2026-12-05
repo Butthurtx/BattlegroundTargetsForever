@@ -248,6 +248,7 @@ private.facade.Locale:Provide("frFR", function() return {
         ["Mousewheel already assigned to cycling globally"] = "La molette est déjà assignée au défilement global des cibles.",
         ["Small"] = "Petites",
         ["Large"] = "Grandes",
+        ["Spec"] = "Spé.",
         ["Role Icons"] = "Icônes de rôle",
         ["Class Art Type"] = "Type d’illustration de classe",
         ["Text Position"] = "Position du texte",

@@ -8,7 +8,9 @@ local WHITE = "Interface\\AddOns\\BattlegroundTargetsForever\\Textures\\Blizzard
 local ROLE_SHEET = "Interface\\AddOns\\BattlegroundTargetsForever\\Textures\\RoleIconsPaper6500.blp"
 -- Battleground Targets Forever: Small/Large like the Targets role icons
 -- (a medallion of 40%/60% of the frame height, inset a tenth of it).
-local ROLE_SCALE = {small=.40, large=.60}
+-- "spec" shows the spec icon at the large size (the role icon stands in
+-- while a spec is unknown).
+local ROLE_SCALE = {small=.40, large=.60, spec=.60}
 local CONTENT_INSET = 5/70
 local OBJECTIVE_NAME_FADE_WIDTH = 50
 -- The hover glow and its rim spill over neighbouring rows. Their two hosts
@@ -806,9 +808,15 @@ function Renderer:Role(row, assigned, mode)
     row.roleAssigned=assigned
     LayoutRole(row)
     self:ObjectiveName(row)
-    -- Spec icons on battleground raid frames only (not the duel frame).
-    local venue=module.Venues and module.Venues:Current()
-    local spec=ROLE_SCALE[mode] and not row.sample and venue~="dueling" and module.Specs and module.Specs:Icon(row.unit)
+    -- Spec icons only in the "spec" mode, on battleground raid frames (not
+    -- the duel frame); the preview shows its sample's emulated spec.
+    local spec
+    if mode=="spec" then
+        if row.sample then spec=row.sample.specIcon
+        elseif module.Venues and module.Venues:Current()~="dueling" and module.Specs then
+            spec=module.Specs:Icon(row.unit)
+        end
+    end
     if row.specIcon then
         if spec then
             row.specIcon:SetTexture(spec)

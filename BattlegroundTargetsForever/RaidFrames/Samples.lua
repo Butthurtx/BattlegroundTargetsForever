@@ -17,6 +17,16 @@ local DATA = {
     {name="Hale", role=1, colour={0,.44,.87}, powerToken="MANA", health=70, absorb=20},
 }
 for _,sample in ipairs(DATA)do sample.name=core.NativeNames:PublicFull(sample.name,"Example")end
+-- Battleground Targets Forever: emulated spec icons for the "Spec" role-icon
+-- mode (Paladin Protection, Priest Holy, Rogue Combat, Druid Balance, Mage
+-- Frost, Warrior Protection, Druid Feral, Shaman Restoration).
+local SAMPLE_SPECS={
+    "Interface\\Icons\\Spell_Holy_DevotionAura","Interface\\Icons\\Spell_Holy_HolyBolt",
+    "Interface\\Icons\\Ability_BackStab","Interface\\Icons\\Spell_Nature_StarFall",
+    "Interface\\Icons\\Spell_Frost_FrostBolt02","Interface\\Icons\\Ability_Warrior_DefensiveStance",
+    "Interface\\Icons\\Ability_Druid_CatForm","Interface\\Icons\\Spell_Nature_MagicImmunity",
+}
+for index,sample in ipairs(DATA)do sample.specIcon=SAMPLE_SPECS[index]end
 local COLOUR_PATHS={}
 for _,key in ipairs({"offensive","defensive","healing","objectives"}) do
     local prefix=key=="objectives" and "raidframes.objectives" or "raidframes.auras."..key

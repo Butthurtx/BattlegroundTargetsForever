@@ -90,7 +90,7 @@ local function Global(page)
     UI:Condition(page,{{path=Path(page,"raidframes.common.enabled"),equals=true}})
     UI:At(page, frameX, -213, 390)
     UI:Choice(page, "Role Icons", OWNER, Path(page,"raidframes.common.showRoleIcons"),
-        {"none", "small", "large"}, {"None", "Small", "Large"})
+        {"none", "small", "large", "spec"}, {"None", "Small", "Large", "Spec"})
     UI:At(page, frameX, -278, 390)
     UI:Choice(page, "Power Bars", OWNER, Path(page,"raidframes.common.powerMode"),
         {"none", "healer", "all"}, {"None", "Healer Only", "All"})

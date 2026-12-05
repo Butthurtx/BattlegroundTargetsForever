@@ -248,6 +248,7 @@ private.facade.Locale:Provide("deDE", function() return {
         ["Mousewheel already assigned to cycling globally"] = "Das Mausrad ist bereits dem globalen Durchwechseln der Ziele zugewiesen.",
         ["Small"] = "Klein",
         ["Large"] = "Groß",
+        ["Spec"] = "Spez.",
         ["Role Icons"] = "Rollensymbole",
         ["Class Art Type"] = "Art der Klassengrafik",
         ["Text Position"] = "Textposition",

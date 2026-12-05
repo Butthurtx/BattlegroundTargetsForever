@@ -248,6 +248,7 @@ private.facade.Locale:Provide("esES", function() return {
         ["Mousewheel already assigned to cycling globally"] = "La rueda del ratón ya está asignada al cambio global de objetivos.",
         ["Small"] = "Pequeños",
         ["Large"] = "Grandes",
+        ["Spec"] = "Espec.",
         ["Role Icons"] = "Iconos de rol",
         ["Class Art Type"] = "Tipo de ilustración de clase",
         ["Text Position"] = "Posición del texto",
