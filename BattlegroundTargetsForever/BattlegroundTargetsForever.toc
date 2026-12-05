@@ -12,7 +12,7 @@
 ## Notes-zhCN: WoW Forever战场PvP框体：敌方与友方条、团队框体和姓名板光环。
 ## Notes-zhTW: WoW Forever戰場PvP框架：敵方與友方條、團隊框架與名條光環。
 ## Author: Miracle (BlitzFramesTwo); personal WoW Forever edition
-## Version: 2.5.2a
+## Version: 2.5.3
 ## RequiredDeps: Blizzard_AuraContainer, Blizzard_UnitFrame
 ## SavedVariables: BlitzFramesTwoForeverDB, BlitzFramesTwoForeverRuntime, BlitzFramesTwoForeverLanguage, BattlegroundTargetsForeverDebug
 ## AddonCompartmentFunc: BlitzBetaCore_OpenCompartment
