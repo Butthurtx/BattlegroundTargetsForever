@@ -45,6 +45,18 @@ local function BattlegroundCapacity(instanceID)
         end
     end
     if pending then return nil end
+    if capacity==nil then
+        -- Battleground Targets Forever: a map missing from the queue list
+        -- (Alterac Valley entered from an Epic queue, a brawl, a holiday map)
+        -- left the session "entering" for good and no frames came up. Fall back
+        -- to the instance's own player cap, then to the known Epic maps.
+        local maxPlayers=select(5,GetInstanceInfo())
+        capacity=PublicNumber(maxPlayers,"instance capacity",true)
+        if capacity==nil or capacity<10 then
+            local EPIC={[30]=40,[628]=40,[1191]=40,[2118]=40,[2197]=40,[1280]=40}
+            capacity=EPIC[instanceID] or 10
+        end
+    end
     return capacity
 end
 
@@ -170,8 +182,17 @@ ReadEnvironment=function()
     if match==nil then return "none","entering",instanceID,"match" end
     local phase=match==Enum.PvPMatchState.Engaged and "running" or "entering"
     local capacity=BattlegroundCapacity(instanceID)
+    -- Battleground Targets Forever: note each battleground resolution once in
+    -- the debug log (/btfdebug), so a map that never starts can be read back.
+    local venue=capacity==nil and "none" or capacity>=35 and "epicBattleground" or "battleground"
+    local note=tostring(instanceID).."/"..tostring(capacity).."/"..venue.."/"..phase
+    if note~=private.lastVenueNote then
+        private.lastVenueNote=note
+        if private.DuelTrace then pcall(private.DuelTrace,"bg map %s capacity %s -> %s (%s)",
+            tostring(instanceID),tostring(capacity),venue,phase) end
+    end
     if capacity==nil then return "none","entering",instanceID,"capacity" end
-    return capacity>=35 and "epicBattleground" or "battleground",phase,instanceID,nil,capacity,match==Enum.PvPMatchState.Complete
+    return venue,phase,instanceID,nil,capacity,match==Enum.PvPMatchState.Complete
 end
 
 local availabilityReason
