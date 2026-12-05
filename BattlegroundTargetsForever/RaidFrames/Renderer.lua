@@ -307,6 +307,11 @@ local function LayoutRole(row)
         row.roleIcon:SetSize(size*2,size*2)
         row.roleIcon:ClearAllPoints()
         row.roleIcon:SetPoint("CENTER",row.textHost,"LEFT",(roleInset+size/2)*factor,0)
+        if row.specIcon then
+            row.specIcon:SetSize(size*factor,size*factor)
+            row.specIcon:ClearAllPoints()
+            row.specIcon:SetPoint("CENTER",row.roleIcon,"CENTER",0,0)
+        end
         left=math.max(inset,(roleInset+size+gap)*factor)
     end
     -- Battleground Targets Forever: the name sits exactly in the frame's
@@ -415,6 +420,7 @@ function Renderer:ObjectiveName(row)
             if not StatusShown(row) then row.name:Show() end
         end
         row.roleIcon:SetAlpha(inside and 0 or 1)
+        if row.specIcon then row.specIcon:SetAlpha(inside and 0 or 1) end
         if row.sample then
             row._objectiveNameActive,row._objectiveNameLayout=nil,nil
         else row._objectiveNameActive=false end
@@ -447,7 +453,7 @@ function Renderer:ObjectiveName(row)
     label:SetPoint("TOPLEFT",row.textHost,"TOPLEFT",left,-inset)
     label:SetSize(math.max(1,width-left-inset),nameSize+6)
     label:Show()
-    row.name:Hide() row.roleIcon:SetAlpha(0)
+    row.name:Hide() row.roleIcon:SetAlpha(0) if row.specIcon then row.specIcon:SetAlpha(0) end
     if StatusShown(row) then clip:SetAlpha(0) else clip:SetAlpha(1) end
     clip:ClearAllPoints()
     clip:SetHeight(nameSize+6)
@@ -571,6 +577,10 @@ local function CreateRow(self,frame,visualParent,owner)
     local roleIcon = Texture(icons, "OVERLAY", 7)
     roleIcon:SetTexture(ROLE_SHEET, "CLAMP", "CLAMP", "TRILINEAR")
     roleIcon:Hide()
+    -- BTF: our side's spec icon takes the role icon's place when known.
+    local specIcon = Texture(icons, "OVERLAY", 7)
+    specIcon:SetTexCoord(.08, .92, .08, .92)
+    specIcon:Hide()
     local feedbackShade=core.FeedbackMotion:CreateShade(content,visual,Art.MASK,bar:GetFrameLevel()+6)
     local haloHost = Frame(visual, bar:GetFrameLevel()+6+HOVER_LIFT)
     haloHost:SetAllPoints(visual) haloHost:SetIgnoreParentAlpha(true)
@@ -585,7 +595,7 @@ local function CreateRow(self,frame,visualParent,owner)
         shadow=shadow, bar=bar, healthHost=bar, healthGhost=ghost,
         ghostRight=ghostRight, ghostLeft=ghostLeft, absorbHost=absorb, absorbArtHost=glass,
         absorbFill=fill, absorbEdge=absorbEdge, absorbReveal=absorbReveal, absorbShape=absorbShape,
-        name=name, status=status, roleIcon=roleIcon, textHost=text, iconHost=icons, highlight=highlight, hover=highlight,
+        name=name, status=status, roleIcon=roleIcon, specIcon=specIcon, textHost=text, iconHost=icons, highlight=highlight, hover=highlight,
         glowFrame=glow, approachHaloHost=haloHost, cardGlow=halo, cardRim=rim,
         selectionFrame=selection, selectionGlow=selectionHalo, selectionRim=selectionRim, feedbackShade=feedbackShade,
         selected=false, paintedCompositeAlpha=1}
@@ -793,8 +803,19 @@ end
 
 function Renderer:Role(row, assigned, mode)
     row.roleMode=mode
+    row.roleAssigned=assigned
     LayoutRole(row)
     self:ObjectiveName(row)
+    local spec=ROLE_SCALE[mode] and not row.sample and module.Specs and module.Specs:Icon(row.unit)
+    if row.specIcon then
+        if spec then
+            row.specIcon:SetTexture(spec)
+            row.specIcon:Show()
+            row.roleIcon:Hide()
+            return
+        end
+        row.specIcon:Hide()
+    end
     if not ROLE_SCALE[mode] or (not (issecretvalue and issecretvalue(assigned)) and type(assigned)~="number") then
         row.roleIcon:Hide()
         return
