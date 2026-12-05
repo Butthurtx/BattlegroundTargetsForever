@@ -48,8 +48,55 @@ local function Release(held)
     if held.strata then pcall(held.frame.SetFrameStrata,held.frame,held.strata) end
 end
 
+-- Blizzard's target/mouseover border (selectionHighlight) is declared with
+-- ignoreParentAlpha, so the container's alpha 0 never reaches it: it was
+-- left floating where the invisible stock frame sits. A post-hook (taint
+-- safe) zeroes it on every highlight update of a member of a leased container.
+local muted=setmetatable({},{__mode="k"})
+local function Leased(frame)
+    for _=1,5 do
+        if type(frame)~="table" or type(frame.GetParent)~="function" then return false end
+        local ok,parent=pcall(frame.GetParent,frame)
+        if not ok then return false end
+        for _,held in pairs(Native.leases) do
+            if held.frame==parent then return true end
+        end
+        frame=parent
+    end
+    return false
+end
+local function Mute(frame)
+    local highlight=type(frame)=="table" and frame.selectionHighlight
+    if type(highlight)~="table" then return end
+    if Native.hidden and Leased(frame) then
+        muted[highlight]=true
+        pcall(highlight.SetAlpha,highlight,0)
+    elseif muted[highlight] then
+        muted[highlight]=nil
+        pcall(highlight.SetAlpha,highlight,1)
+    end
+end
+local hookedHighlight
+local function HookHighlight()
+    if hookedHighlight or type(CompactUnitFrame_UpdateSelectionHighlight)~="function" then return end
+    hookedHighlight=true
+    hooksecurefunc("CompactUnitFrame_UpdateSelectionHighlight",Mute)
+end
+HookHighlight()
+
 local function Fade(on)
+    HookHighlight()
     if module.SetGroupFramesHidden then module.SetGroupFramesHidden(on) end
+    -- Stock frames that already show a border: mute (or restore) now.
+    local scan={}
+    for index=1,40 do scan[#scan+1]=_G["CompactRaidFrame"..index] end
+    for group=1,8 do for index=1,5 do scan[#scan+1]=_G["CompactRaidGroup"..group.."Member"..index] end end
+    for index=1,5 do scan[#scan+1]=_G["CompactPartyFrameMember"..index] end
+    for _,frame in ipairs(scan) do pcall(Mute,frame) end
+    if not on then
+        for highlight in pairs(muted) do pcall(highlight.SetAlpha,highlight,1) end
+        wipe(muted)
+    end
 end
 
 -- Kept for callers: the duel fade is now the general fade.
