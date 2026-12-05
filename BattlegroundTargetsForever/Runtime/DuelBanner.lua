@@ -107,18 +107,13 @@ end
 -- At the countdown: the player who challenged us (DUEL_REQUESTED), seen on
 -- any unit, or else the player's target (whom we challenged).
 local challenger
--- BTF: UnitIsUnit can be secret on Forever; only a readable false counts.
-local function NotPlayer(unit)
-    local ok, same = pcall(UnitIsUnit, unit, "player")
-    return ok and not issecretvalue(same) and same == false
-end
 local function RememberOpponent()
     local found, foundClass
     if challenger then
         local wanted = challenger
         EachUnit(function(unit)
             local name, class = UnitInfo(unit)
-            if name and Same(name, wanted) and NotPlayer(unit) then
+            if name and Same(name, wanted) and not UnitIsUnit(unit, "player") then
                 found, foundClass = name, class
                 return true
             end
@@ -126,7 +121,7 @@ local function RememberOpponent()
     end
     if not found then
         local name, class = UnitInfo("target")
-        if name and NotPlayer("target") then found, foundClass = name, class end
+        if name and not UnitIsUnit("target", "player") then found, foundClass = name, class end
     end
     if found then opponentName, opponentClass = found, foundClass end
     return found
@@ -395,7 +390,7 @@ end
 local debugFrame
 local function DebugWindow(lines)
     if not debugFrame then
-        local frame = CreateFrame("Frame", "BattlegroundTargetsForeverDebugWindow", UIParent, "BackdropTemplate")
+        local frame = CreateFrame("Frame", "BattlegroundTargetsForeverDebug", UIParent, "BackdropTemplate")
         frame:SetSize(760, 420)
         frame:SetPoint("CENTER")
         frame:SetFrameStrata("FULLSCREEN_DIALOG")
