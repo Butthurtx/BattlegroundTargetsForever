@@ -802,11 +802,14 @@ function Renderer:Identity(row, name, red, green, blue, connected)
 end
 
 function Renderer:Role(row, assigned, mode)
-    row.roleMode=mode
+    -- BTF: a known spec shows even with role icons off ("none" -> small).
+    row.roleSetting=mode
     row.roleAssigned=assigned
+    local spec=not row.sample and module.Specs and module.Specs:Icon(row.unit)
+    if spec and not ROLE_SCALE[mode] then mode="small" end
+    row.roleMode=mode
     LayoutRole(row)
     self:ObjectiveName(row)
-    local spec=ROLE_SCALE[mode] and not row.sample and module.Specs and module.Specs:Icon(row.unit)
     if row.specIcon then
         if spec then
             row.specIcon:SetTexture(spec)

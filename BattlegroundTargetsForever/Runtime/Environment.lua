@@ -147,6 +147,15 @@ function private.NewSessionView(
     })
 end
 
+-- Battleground Targets Forever: a battleground missing from the queue list
+-- (Alterac Valley entered as a group never left "capacity pending", so the
+-- raid frames never mounted) falls back to the instance's own player cap.
+local function InstanceCapacity()
+    local ok,_,_,_,_,maxPlayers=pcall(GetInstanceInfo)
+    if not ok or issecretvalue(maxPlayers) or type(maxPlayers)~="number" or maxPlayers<=0 then return nil end
+    return maxPlayers
+end
+
 -- An unexposed field is availability pending, never a normal/Epic guess.
 -- Required APIs are called directly; the removed arena API does not exist in
 -- the current client. GetInstanceInfo's public instance kind owns that route.
@@ -170,8 +179,32 @@ ReadEnvironment=function()
     if match==nil then return "none","entering",instanceID,"match" end
     local phase=match==Enum.PvPMatchState.Engaged and "running" or "entering"
     local capacity=BattlegroundCapacity(instanceID)
+    if capacity==nil then capacity=InstanceCapacity() end
     if capacity==nil then return "none","entering",instanceID,"capacity" end
     return capacity>=35 and "epicBattleground" or "battleground",phase,instanceID,nil,capacity,match==Enum.PvPMatchState.Complete
+end
+
+-- /btfenv: what the venue detection reads right now.
+SLASH_BTFENV1="/btfenv"
+SlashCmdList.BTFENV=function()
+    local function Say(text) DEFAULT_CHAT_FRAME:AddMessage("|cff66ccffBTF env|r: "..text) end
+    local name,kind,_,_,maxPlayers,_,_,instanceID=GetInstanceInfo()
+    local function Show(v) return issecretvalue(v) and "SECRET" or tostring(v) end
+    Say(("instance %s kind=%s maxPlayers=%s id=%s"):format(Show(name),Show(kind),Show(maxPlayers),Show(instanceID)))
+    local okList,listed=pcall(BattlegroundCapacity,PublicNumber(instanceID,"instance ID"))
+    Say("queue-list capacity: "..(okList and tostring(listed) or ("error "..tostring(listed))))
+    local ok,venue,phase,id,pending,capacity=pcall(ReadEnvironment)
+    if ok then Say(("venue=%s phase=%s pending=%s capacity=%s"):format(tostring(venue),tostring(phase),tostring(pending),tostring(capacity)))
+    else Say("read error "..tostring(venue)) end
+    local raid=private.modules and private.modules.raidframes
+    local layout=raid and raid.Layout
+    if layout then
+        Say(("raid frames: allowed=%s pending=%s profile=%s capacity=%s"):format(tostring(layout.instanceAllowed),
+            tostring(layout.contextPending),tostring(layout.profile),tostring(layout.groupCapacity)))
+    end
+    local runtime=raid and raid.Runtime
+    if runtime then Say(("runtime: configured=%s active=%s mounted=%s"):format(tostring(runtime.configured),
+        tostring(runtime.active),tostring(runtime.mounted))) end
 end
 
 local availabilityReason

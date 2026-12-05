@@ -112,8 +112,8 @@ local function Repaint()
     local Runtime,Renderer=module.Runtime,module.Renderer
     if not (Runtime and Runtime.active and Renderer) then return end
     for _,row in ipairs(Runtime.rows) do
-        if row.listening and row.roleMode then
-            pcall(Renderer.Role,Renderer,row,row.roleAssigned,row.roleMode)
+        if row.listening and row.roleSetting then
+            pcall(Renderer.Role,Renderer,row,row.roleAssigned,row.roleSetting)
         end
     end
 end
