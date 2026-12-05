@@ -46,6 +46,9 @@ jobs:
           echo "VERSION=$version" >> "$GITHUB_ENV"
           echo "INTERFACE=$interface" >> "$GITHUB_ENV"
           echo "ZIP=$ADDON-$version-forever.zip" >> "$GITHUB_ENV"
+          # WowUp shows the chosen asset's file name as the version, so the
+          # asset release.json points at is named just "v<version>".
+          echo "WOWUP_ASSET=v$version" >> "$GITHUB_ENV"
 
       - name: Build zip and release.json
         run: |
@@ -60,7 +63,7 @@ jobs:
               {
                 "name": "$ADDON",
                 "version": "$VERSION",
-                "filename": "$ZIP",
+                "filename": "$WOWUP_ASSET",
                 "nolib": false,
                 "metadata": [ { "flavor": "forever", "interface": $INTERFACE } ]
               }
@@ -80,3 +83,16 @@ jobs:
               --title "Battleground Targets Forever $VERSION" \
               --notes "WoW Forever (interface $INTERFACE). Install with WoWUp: Get Addons → Install from URL → https://github.com/${{ github.repository }}  ·  Manual: unzip $ZIP into World of Warcraft\\_forever_\\Interface\\AddOns\\"
           fi
+
+      - name: Upload the WowUp asset (named by version, zip content type)
+        run: |
+          release_id=$(gh api "repos/${{ github.repository }}/releases/tags/$TAG" -q .id)
+          old=$(gh api "repos/${{ github.repository }}/releases/$release_id/assets" -q ".[] | select(.name==\"$WOWUP_ASSET\") | .id")
+          if [ -n "$old" ]; then gh api -X DELETE "repos/${{ github.repository }}/releases/assets/$old"; fi
+          curl -sSf -X POST \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            -H "Content-Type: application/zip" \
+            --data-binary @"dist/$ZIP" \
+            "https://uploads.github.com/repos/${{ github.repository }}/releases/$release_id/assets?name=$WOWUP_ASSET" \
+            -o /dev/null
+          gh api "repos/${{ github.repository }}/releases/$release_id/assets" -q '.[] | "\(.name) \(.content_type) \(.size)"'
