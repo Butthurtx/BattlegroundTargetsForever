@@ -197,10 +197,19 @@ end
 
 local availabilityReason
 local availabilityListening=false
+-- Battleground Targets Forever: a pending read (match state, map capacity)
+-- was retried only on a roster change; in a full Epic battleground none may
+-- come, and the frames stayed off until /reload. Retry once a second too.
+local availabilityTicker
 local function CommitAvailability()
     local session=private.environmentSession
     local previous=private.environmentAvailabilityPending
     if availabilityReason~=nil then
+        if not availabilityTicker and C_Timer and C_Timer.NewTicker then
+            availabilityTicker=C_Timer.NewTicker(1,function()
+                if private.WakeDriver then pcall(private.WakeDriver,"core.environment") end
+            end)
+        end
         if not availabilityListening then
             private.bootstrapFrame:RegisterEvent("GROUP_ROSTER_UPDATE")
             availabilityListening=true
@@ -211,6 +220,7 @@ local function CommitAvailability()
                 sessionEpoch=session.sessionEpoch,reason=availabilityReason}
         end
     else
+        if availabilityTicker then availabilityTicker:Cancel() availabilityTicker=nil end
         if availabilityListening then
             private.bootstrapFrame:UnregisterEvent("GROUP_ROSTER_UPDATE")
             availabilityListening=false
