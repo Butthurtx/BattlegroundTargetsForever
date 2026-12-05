@@ -695,7 +695,7 @@ end
 module.SetGroupFramesHidden=SetGroupFramesHidden
 
 UI:RegisterTestParticipant("raidframes", function(active,venue)
-    SetGroupFramesHidden(active and venue=="dueling" or module.NativeFrames.duelFaded==true)
+    SetGroupFramesHidden(active and venue=="dueling" or module.NativeFrames.duelFaded==true or module.NativeFrames.hidden==true)
     if not active or not module.Venues:Get("raidframes.common.enabled",venue)
         or not core.IsRaidFrameInstanceAllowed() or not core.CanUseSuiteTest() then
         Showcase:Stop() module.Layout:ClearTestProfile() return

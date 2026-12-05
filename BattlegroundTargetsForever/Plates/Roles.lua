@@ -49,6 +49,8 @@ local function Paint(root, owner)
         if not live then return Hide() end
         local role = record.showcase and (mode == "all" and 2 or 4) or record.roleAssigned
         if not issecretvalue(role) and type(role) ~= "number" then return Hide() end
+        -- BTF: 0 (no role) or any other value has no sprite cell.
+        if not issecretvalue(role) and role ~= 2 and role ~= 4 and role ~= 8 then return Hide() end
         icon = root._plateRole
         if not icon then
             icon = root._plateHeader:CreateTexture(nil, "OVERLAY", nil, 7)
