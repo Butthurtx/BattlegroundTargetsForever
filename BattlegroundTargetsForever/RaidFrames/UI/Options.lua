@@ -84,8 +84,7 @@ local function Global(page)
     -- Shared across venue pages, and editable before custom frames are enabled.
     page._requiresModule=nil
     UI:At(page,frameX,-148,390)
-    local performance=UI:Checkbox(page,"Performance Mode",OWNER,"raidframes.common.performanceMode")
-    UI:Help(performance,"Performance Mode","On: reduce Blizzard raid-frame activity. Off: keep Blizzard frames active while hidden for PvE transitions. Changing this setting after frames have been replaced requires a reload.")
+    -- Performance Mode removed: Blizzard frames are now faded, never parked.
     page._requiresModule=OWNER
     UI:Condition(page,{{path=Path(page,"raidframes.common.enabled"),equals=true}})
     UI:At(page, frameX, -213, 390)
