@@ -805,7 +805,7 @@ function Renderer:Role(row, assigned, mode)
     -- BTF: a known spec shows even with role icons off ("none" -> small).
     row.roleSetting=mode
     row.roleAssigned=assigned
-    local spec=not row.sample and module.Specs and module.Specs:Icon(row.unit)
+    local spec=not row.sample and row.showSpec~=false and module.Specs and module.Specs:Icon(row.unit)
     if spec and not ROLE_SCALE[mode] then mode="small" end
     row.roleMode=mode
     LayoutRole(row)

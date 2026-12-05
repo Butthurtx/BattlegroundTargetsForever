@@ -137,6 +137,7 @@ local function Role(row, assigned, hasAssigned)
     local mode=Get("showRoleIcons")
     local powerMode=config.powerMode
     if not hasAssigned then assigned=UnitGroupRolesAssignedEnum(row.unit) end
+    row.showSpec=Get("showSpecIcons")~=false
     Renderer:Role(row,assigned,mode)
     -- Direct friendly raid tokens expose their assigned group role. Guard
     -- unexpected restricted results before equality; opponent data is unused.

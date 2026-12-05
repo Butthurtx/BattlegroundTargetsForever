@@ -30,6 +30,9 @@ module.descriptor = {
             { path = "raidframes.common.showRoleIcons", type = "enum", default = "small",
               validate = "stringChoice", choices = { "none", "small", "large" },
               export = true, affectsDemand = false, affectsGeometry = false },
+            -- BTF: our side's spec (talent tree) icon in place of the role icon.
+            { path = "raidframes.common.showSpecIcons", type = "boolean", default = true,
+              validate = "boolean", export = true, affectsDemand = false, affectsGeometry = false },
             { path = "raidframes.common.powerMode", type = "enum", default = "healer",
               validate = "stringChoice", choices = { "none", "healer", "all" },
               export = true, affectsDemand = false, affectsGeometry = false },
@@ -185,7 +188,7 @@ Objective("offsetY","integer",0,-200,200)
 
 -- Separate Epic options begin as a one-time copy of the established profile.
 -- Old size/layout/position paths already distinguish forty players and remain authoritative.
-local scopedCommon={enabled=true,showRoleIcons=true,powerMode=true,spacing=true,rangeOpacity=true}
+local scopedCommon={enabled=true,showRoleIcons=true,showSpecIcons=true,powerMode=true,spacing=true,rangeOpacity=true}
 for _,section in ipairs({"common","auras","objectives"}) do
     local sectionID="raidframes.epic."..section
     local leaves={}

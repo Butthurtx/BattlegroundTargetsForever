@@ -983,7 +983,7 @@ local function FillDueling(profile)
         local duel={}
         if type(raid.common)=="table" then
             duel.common={}
-            for _,key in ipairs({"enabled","showRoleIcons","powerMode","spacing","rangeOpacity"}) do
+            for _,key in ipairs({"enabled","showRoleIcons","showSpecIcons","powerMode","spacing","rangeOpacity"}) do
                 duel.common[key]=DeepCopy(raid.common[key])
             end
         end
@@ -1012,6 +1012,11 @@ local function FillRaidTexture(profile)
             local auras=type(root)=="table" and root.auras
             local debuffs=type(auras)=="table" and auras.debuffs
             if type(debuffs)=="table" and debuffs.position==nil then debuffs.position="inside" end
+        end
+        -- Battleground Targets Forever: spec icons (added later) start on.
+        for _,root in ipairs({raid, raid.epic, raid.duel}) do
+            local common=type(root)=="table" and root.common
+            if type(common)=="table" and common.showSpecIcons==nil then common.showSpecIcons=true end
         end
         -- Battleground Targets Forever: the duel frame has its own size and anchor.
         local common=raid.common

@@ -83,13 +83,15 @@ local function Global(page)
     page._raidEnabled=Header(page,frameX,-90,"Custom Raid Frames",Path(page,"raidframes.common.enabled"))
     -- Shared across venue pages, and editable before custom frames are enabled.
     page._requiresModule=nil
-    UI:At(page,frameX,-148,390)
     -- Performance Mode removed: Blizzard frames are now faded, never parked.
     page._requiresModule=OWNER
     UI:Condition(page,{{path=Path(page,"raidframes.common.enabled"),equals=true}})
-    UI:At(page, frameX, -213, 390)
+    UI:At(page, frameX, -148, 390)
     UI:Choice(page, "Role Icons", OWNER, Path(page,"raidframes.common.showRoleIcons"),
         {"none", "small", "large"}, {"None", "Small", "Large"})
+    UI:At(page, frameX, -213, 390)
+    local spec=UI:Checkbox(page, "Show Spec Instead of Role", OWNER, Path(page,"raidframes.common.showSpecIcons"))
+    UI:Help(spec,"Spec Icons","Show each ally's talent spec icon in place of the role icon once it is known (read out of combat by inspecting). Enemies can't be inspected on Forever.")
     UI:At(page, frameX, -278, 390)
     UI:Choice(page, "Power Bars", OWNER, Path(page,"raidframes.common.powerMode"),
         {"none", "healer", "all"}, {"None", "Healer Only", "All"})
