@@ -212,13 +212,13 @@ local targetsSettings = {
             {
                 -- Epic keeps Off/Nameplate only; no spell-range collector.
                 path = "targets.epicBattleground.enemy.rangeMode",
-                type = "enum", default = "off", validate = "stringChoice",
+                type = "enum", default = "nameplate", validate = "stringChoice",
                 choices = { "off", "nameplate" },
                 export = true, affectsDemand = true, affectsGeometry = false,
             },
             {
                 path = "targets.epicBattleground.enemy.rangeOpacity",
-                type = "number", default = 0.15, validate = "numberRange",
+                type = "number", default = 0.35, validate = "numberRange",
                 range = { min = 0, max = 1 },
                 export = true, affectsDemand = false, affectsGeometry = false,
             },
