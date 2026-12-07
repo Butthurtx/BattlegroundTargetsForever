@@ -885,6 +885,10 @@ local function ApplyEntryGeometry(entry, view, quick)
     if positionChanged then PositionOverlay(entry) end
     Feedback:SetHoverScale(entry.pingMotion,pingZoom)
     entry.appliedWidth = width
+    -- BTF: health end fades match the raid frames (short, width-scaled).
+    if entry.edgeFeather and entry.edgeFeatherLeft and entry.healthTexture then
+        pcall(private.BarArt.AnchorFeathers, entry.edgeFeather, entry.edgeFeatherLeft, entry.healthTexture, width)
+    end
     entry.appliedHeight = height
     entry.appliedSpacing = spacing
     entry.appliedDisplayScale = displayScale
@@ -1920,15 +1924,17 @@ end
 
 -- Active material continuations gate every feather anchor individually;
 -- constructor/raid helpers above retain their existing fixed geometry policy.
-function private.BarArt.AnchorMaterialFeathers(right,left,texture,Call)
+function private.BarArt.AnchorMaterialFeathers(right,left,texture,Call,compactWidth)
+    -- BTF: with a width, use the raid frames' short end fade (see AnchorFeathers).
+    local scale = type(compactWidth)=="number" and compactWidth>0 and math.min(1, compactWidth / 300) * .5 or 1
     if not Call(right.ClearAllPoints,right)then return false end
-    if not Call(right.SetWidth,right,48)then return false end
-    if not Call(right.SetPoint,right,"TOPRIGHT",texture,"TOPRIGHT",EDGE_FEATHER_OFFSET,2)then return false end
-    if not Call(right.SetPoint,right,"BOTTOMRIGHT",texture,"BOTTOMRIGHT",EDGE_FEATHER_OFFSET,-2)then return false end
+    if not Call(right.SetWidth,right,48*scale)then return false end
+    if not Call(right.SetPoint,right,"TOPRIGHT",texture,"TOPRIGHT",EDGE_FEATHER_OFFSET*scale,2*scale)then return false end
+    if not Call(right.SetPoint,right,"BOTTOMRIGHT",texture,"BOTTOMRIGHT",EDGE_FEATHER_OFFSET*scale,-2*scale)then return false end
     if not Call(left.ClearAllPoints,left)then return false end
-    if not Call(left.SetWidth,left,48)then return false end
-    if not Call(left.SetPoint,left,"TOPLEFT",texture,"TOPLEFT",-EDGE_FEATHER_OFFSET,2)then return false end
-    return Call(left.SetPoint,left,"BOTTOMLEFT",texture,"BOTTOMLEFT",-EDGE_FEATHER_OFFSET,-2)
+    if not Call(left.SetWidth,left,48*scale)then return false end
+    if not Call(left.SetPoint,left,"TOPLEFT",texture,"TOPLEFT",-EDGE_FEATHER_OFFSET*scale,2*scale)then return false end
+    return Call(left.SetPoint,left,"BOTTOMLEFT",texture,"BOTTOMLEFT",-EDGE_FEATHER_OFFSET*scale,-2*scale)
 end
 
 local function AnchorEdgeFeathers(entry, healthTexture)
@@ -3564,7 +3570,7 @@ local function ApplyArtworkFill(entry)
             if texture~=entry.healthTexture then
                 entry.healthTexture=texture
                 entry.paintedHealthAlpha=nil
-                if not private.BarArt.AnchorMaterialFeathers(entry.edgeFeather,entry.edgeFeatherLeft,texture,Call)then return end
+                if not private.BarArt.AnchorMaterialFeathers(entry.edgeFeather,entry.edgeFeatherLeft,texture,Call,entry.appliedWidth)then return end
                 if not Call(entry.absorbHost.ClearAllPoints,entry.absorbHost)then return end
                 if not Call(entry.absorbHost.SetPoint,entry.absorbHost,"TOPLEFT",texture,"TOPRIGHT",0,0)then return end
                 if not Call(entry.absorbHost.SetPoint,entry.absorbHost,"BOTTOMLEFT",texture,"BOTTOMRIGHT",0,0)then return end
