@@ -1,7 +1,7 @@
 # Builds the addon zip for WoW Forever and publishes it as a GitHub release,
 # in the shape WoWUp's GitHub provider reads: a "*-forever.zip" asset whose root
 # holds the BattlegroundTargetsForever/ folder, plus a BigWigs-style release.json
-# with flavor "forever".
+# with flavor "forever" (and "mainline" when the TOC lists a Retail interface).
 #
 # Run it by pushing a tag (git tag v2.5.3 && git push origin v2.5.3), by creating
 # a release with a new tag on GitHub, or from the Actions tab (Run workflow).
@@ -45,6 +45,9 @@ jobs:
           fi
           echo "VERSION=$version" >> "$GITHUB_ENV"
           echo "INTERFACE=$interface" >> "$GITHUB_ENV"
+          # second Interface value, when present: the Retail (mainline) client
+          retail=$(grep -m1 '^## Interface:' "$toc" | sed 's/^## Interface:[[:space:]]*//' | tr -d '\r' | cut -s -d, -f2 | tr -d ' ')
+          echo "RETAIL_INTERFACE=$retail" >> "$GITHUB_ENV"
           echo "ZIP=$ADDON-$version-forever.zip" >> "$GITHUB_ENV"
           # WowUp shows the chosen asset's file name as the version, so the
           # asset release.json points at is named just "v<version>".
@@ -57,6 +60,8 @@ jobs:
           # the zip must hold exactly one top-level folder, the addon itself
           tops=$(unzip -Z1 "dist/$ZIP" | cut -d/ -f1 | sort -u)
           [ "$tops" = "$ADDON" ] || { echo "Unexpected zip root: $tops"; exit 1; }
+          meta="{ \"flavor\": \"forever\", \"interface\": $INTERFACE }"
+          if [ -n "$RETAIL_INTERFACE" ]; then meta="$meta, { \"flavor\": \"mainline\", \"interface\": $RETAIL_INTERFACE }"; fi
           cat > dist/release.json <<JSON
           {
             "releases": [
@@ -65,7 +70,7 @@ jobs:
                 "version": "$VERSION",
                 "filename": "$WOWUP_ASSET",
                 "nolib": false,
-                "metadata": [ { "flavor": "forever", "interface": $INTERFACE } ]
+                "metadata": [ $meta ]
               }
             ]
           }
@@ -81,7 +86,7 @@ jobs:
             gh release create "$TAG" "dist/$ZIP" dist/release.json \
               --target "$GITHUB_SHA" \
               --title "Battleground Targets Forever $VERSION" \
-              --notes "WoW Forever (interface $INTERFACE). Install with WoWUp: Get Addons → Install from URL → https://github.com/${{ github.repository }}  ·  Manual: unzip $ZIP into World of Warcraft\\_forever_\\Interface\\AddOns\\"
+              --notes "WoW Forever (interface $INTERFACE)${RETAIL_INTERFACE:+ and Retail (interface $RETAIL_INTERFACE)}. Install with WoWUp: Get Addons → Install from URL → https://github.com/${{ github.repository }}  ·  Manual: unzip $ZIP into World of Warcraft\\_forever_\\Interface\\AddOns\\ or \\_retail_\\Interface\\AddOns\\"
           fi
 
       - name: Upload the WowUp asset (named by version, zip content type)
