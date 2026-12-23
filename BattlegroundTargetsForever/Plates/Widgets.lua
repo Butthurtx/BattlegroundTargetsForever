@@ -7,6 +7,9 @@ local colours = {
     MAGE = { 0.25, 0.78, 0.92 }, PALADIN = { 0.96, 0.55, 0.73 },
     PRIEST = { 1, 1, 1 }, ROGUE = { 1, 0.96, 0.41 }, SHAMAN = { 0, 0.44, 0.87 },
     WARLOCK = { 0.53, 0.53, 0.93 }, WARRIOR = { 0.78, 0.61, 0.43 },
+    -- Retail-only classes
+    DEATHKNIGHT = { 0.77, 0.12, 0.23 }, DEMONHUNTER = { 0.64, 0.19, 0.79 },
+    EVOKER = { 0.20, 0.58, 0.50 }, MONK = { 0, 1, 0.60 },
 }
 local function TeamClassColour(class)
     assert(not issecretvalue(class) and type(class) == "string" and colours[class],

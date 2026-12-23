@@ -18,6 +18,16 @@ local COLOURS={MANA={.31,.45,.85},RAGE={.78,.25,.25},ENERGY={.90,.86,.36},FOCUS=
 local STARTS_FULL={MANA=true,ENERGY=true,FOCUS=true,ESSENCE=true}
 local CLASS_POWER={WARRIOR="RAGE",ROGUE="ENERGY",HUNTER="MANA",MAGE="MANA",PALADIN="MANA",
     WARLOCK="MANA",PRIEST="MANA",SHAMAN="MANA",DRUID="MANA"}
+-- Retail (Midnight): hunters use Focus, and the classes Forever does not have
+local RETAIL=(select(4,GetBuildInfo())or 0)>=100000
+local SPEC_POWER={}
+if RETAIL then
+    CLASS_POWER.HUNTER="FOCUS"
+    CLASS_POWER.DEATHKNIGHT,CLASS_POWER.DEMONHUNTER,CLASS_POWER.EVOKER,CLASS_POWER.MONK="RUNIC_POWER","FURY","MANA","ENERGY"
+    SPEC_POWER={[102]="LUNAR_POWER",[103]="ENERGY",[104]="RAGE",[105]="MANA",
+        [256]="MANA",[257]="MANA",[258]="INSANITY",[262]="MAELSTROM",[263]="MANA",[264]="MANA",
+        [268]="ENERGY",[269]="ENERGY",[270]="MANA"}
+end
 function Vitals:PowerPresentationColour(token)
     assert(not issecretvalue(token)and type(token)=="string"and COLOURS[token],
         "BlitzFramesTwo Beta: unsupported native primary resource colour")
@@ -114,7 +124,8 @@ local function PowerPrediction(state,reviving)
     if sample then token=sample.token
     else
         local record=state.record
-        token=CLASS_POWER[record.classToken]
+        token=record.spec and SPEC_POWER[record.spec.specID]
+        if token==nil then token=CLASS_POWER[record.classToken]end
     end
     local full=token~=nil and STARTS_FULL[token]==true
     -- Generated resources retain their last reading on revival. Before first

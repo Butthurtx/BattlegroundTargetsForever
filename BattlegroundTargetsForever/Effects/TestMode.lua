@@ -8,7 +8,8 @@ local TestMode={}
 BlitzBetaCore.TestMode=TestMode
 
 local POWER={WARRIOR="RAGE",ROGUE="ENERGY",HUNTER="MANA",PALADIN="MANA",
-    PRIEST="MANA",DRUID="MANA",MAGE="MANA",SHAMAN="MANA",WARLOCK="MANA"}
+    PRIEST="MANA",DRUID="MANA",MAGE="MANA",SHAMAN="MANA",WARLOCK="MANA",
+    DEATHKNIGHT="RUNIC_POWER",DEMONHUNTER="FURY",MONK="ENERGY",EVOKER="MANA"}
 -- Roles belong only to these authored presentation specimens, not class inference.
 local ENEMIES={
     {name="Korak",role="TANK",classToken="WARRIOR",health=92,power=64,plate=true,

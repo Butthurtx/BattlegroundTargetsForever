@@ -8,6 +8,8 @@ local ROOT = "Interface\\AddOns\\BattlegroundTargetsForever\\Targets\\Textures\\
 local CLASS_NAME = {
     DRUID = "Druid", HUNTER = "Hunter", MAGE = "Mage", PALADIN = "Paladin", PRIEST = "Priest",
     ROGUE = "Rogue", SHAMAN = "Shaman", WARLOCK = "Warlock", WARRIOR = "Warrior",
+    -- Retail-only classes (their art ships in Targets/Textures too)
+    DEATHKNIGHT = "DeathKnight", DEMONHUNTER = "DemonHunter", EVOKER = "Evoker", MONK = "Monk",
 }
 -- Approved paper bars: 512 x 77 content, packed into 1024 x 128 textures
 -- with a one-pixel extruded edge. Bake once with premultiplied-alpha Lanczos;
@@ -28,9 +30,9 @@ end
 
 -- Class artwork is independent of native role display.
 local CHARACTER_HEIGHT = { PRIEST=68, WARRIOR=69, DRUID=70, HUNTER=71, MAGE=70, PALADIN=69,
-    ROGUE=70, SHAMAN=72, WARLOCK=69 }
+    ROGUE=70, SHAMAN=72, WARLOCK=69, DEATHKNIGHT=70, DEMONHUNTER=70, EVOKER=69, MONK=69 }
 local OBJECT_HEIGHT = { PRIEST=69, WARRIOR=69, DRUID=70, HUNTER=73, MAGE=70, PALADIN=70,
-    ROGUE=70, SHAMAN=72, WARLOCK=69 }
+    ROGUE=70, SHAMAN=72, WARLOCK=69, DEATHKNIGHT=70, DEMONHUNTER=71, EVOKER=69, MONK=70 }
 -- Approved AnimLabs tuning: foreground art and surrounding paper opacity.
 local BAR_OPACITY = {
     iconBar = {
@@ -43,6 +45,8 @@ local BAR_OPACITY = {
         ROGUE = { 0.30, 0.17 },
         SHAMAN = { 0.20, 0.17 },
         WARLOCK = { 0.20, 0.20 },
+        DEATHKNIGHT = { 0.20, 0.23 }, DEMONHUNTER = { 0.20, 0.25 },
+        EVOKER = { 0.20, 0.10 }, MONK = { 0.25, 0.17 },
     },
     characterBar = {
         PRIEST = { 0.30, 0.60 },
@@ -54,6 +58,8 @@ local BAR_OPACITY = {
         ROGUE = { 0.30, 0.25 },
         SHAMAN = { 0.30, 0.25 },
         WARLOCK = { 0.30, 0.25 },
+        DEATHKNIGHT = { 0.30, 0.25 }, DEMONHUNTER = { 0.30, 0.25 },
+        EVOKER = { 0.30, 0.25 }, MONK = { 0.30, 0.25 },
     },
 }
 local CHARACTER_BARS, OBJECT_BARS = {}, {}

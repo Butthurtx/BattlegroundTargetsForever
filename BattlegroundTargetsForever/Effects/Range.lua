@@ -7,15 +7,26 @@ BlitzBetaCore.Range = Range
 -- metadata. Forever spell/rank eligibility still needs native validation.
 -- No eligible candidate remains explicitly unavailable, never another mode.
 local PROBES = {
-    DRUID = {5176,8921,6795}, HUNTER = {75,3044,2764},
-    MAGE = {116,133,118}, PALADIN = {20473,20271,853}, PRIEST = {585,589,8092},
-    ROGUE = {2094,1752,2764}, SHAMAN = {403,8042,370},
-    WARLOCK = {686,5782}, WARRIOR = {355,5246},
+    -- WoW Forever spells first, then Retail (Midnight) ones; only spells the
+    -- player knows are used (Client.RangeSpell checks the spellbook).
+    DEATHKNIGHT = {47541,49576,45524,77575},
+    DEMONHUNTER = {185123,204021,183752,185245,204157},
+    DRUID = {5176,8921,6795,190984,93402},
+    EVOKER = {362969,361469,355913},
+    HUNTER = {75,3044,2764,466930,185358,193455},
+    MAGE = {116,133,118,44425,30451,44614},
+    MONK = {117952,115546,116670,115078},
+    PALADIN = {20473,20271,853,62124,275779},
+    PRIEST = {585,589,8092,17,2061},
+    ROGUE = {2094,1752,2764,185565,36554,185763},
+    SHAMAN = {403,8042,370,188196,188389},
+    WARLOCK = {686,5782,172,232670},
+    WARRIOR = {355,5246,57755,100},
 }
 function Range.Probe()
     local _, class = Client.UnitClass("player")
-    assert(not issecretvalue(class) and type(class) == "string" and PROBES[class],
-        "BlitzFramesTwoBeta: supported public player class required for range probe")
+    -- an unknown or hidden class has no probe: range by ability stays unavailable
+    if issecretvalue(class) or type(class) ~= "string" or not PROBES[class] then return nil end
     for _, spellID in ipairs(PROBES[class]) do
         local name, yards = Client.RangeSpell(spellID)
         if name then return name, yards end

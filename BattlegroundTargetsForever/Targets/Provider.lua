@@ -122,6 +122,9 @@ local TEAM_COLOUR = {
     PRIEST = { 1.00, 1.00, 1.00 }, ROGUE = { 1.00, 0.96, 0.41 },
     SHAMAN = { 0.00, 0.44, 0.87 }, WARLOCK = { 0.53, 0.53, 0.93 },
     WARRIOR = { 0.78, 0.61, 0.43 },
+    -- Retail-only classes
+    DEATHKNIGHT = { 0.77, 0.12, 0.23 }, DEMONHUNTER = { 0.64, 0.19, 0.79 },
+    EVOKER = { 0.20, 0.58, 0.50 }, MONK = { 0.00, 1.00, 0.60 },
 }
 -- Original1.1.1e miniature sample order; synthetic decoration only. A35/A60.
 local MINI_CLASSES = { "WARRIOR", "MAGE", "DRUID", "ROGUE", "PRIEST",
