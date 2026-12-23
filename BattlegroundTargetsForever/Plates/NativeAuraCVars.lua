@@ -68,6 +68,8 @@ local function NewLease(CVAR, JOURNAL, unitKind, frameName)
         -- Keep it until release succeeds, including after a refused combat write.
         Save()
         local success = target == current
+        -- BTF: a combat write may be refused with an error; wait for combat to end.
+        if not success and InCombatLockdown() then Retry(true) return end
         if not success then
             writing = true
             local complete = true

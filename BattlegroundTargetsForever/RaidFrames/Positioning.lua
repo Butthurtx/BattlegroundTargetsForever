@@ -105,7 +105,7 @@ function Positioning:Stop(save)
     do (function() drag.binding.projection:ClearAllPoints() end)() end
     do (function() drag.binding.root:StopMovingOrSizing() end)() end
     do
-do (function()
+local finished,failure=pcall(function()
             if save and not InCombatLockdown() and Current(drag) then
                 -- Endpoint truth comes from the actual native mover, never
                 -- from the legend/projection callback's cached coordinates.
@@ -123,10 +123,11 @@ do (function()
                     end
                 elseif not Current(drag) then self:Restore(drag.binding) end
             else self:Restore(drag.binding) end
-        end)() end
-end
+        end)
     self.finishing=nil
     do (function() self:UpdateInput() end)() end
+    if not finished then geterrorhandler()(failure) end
+end
 
 end
 

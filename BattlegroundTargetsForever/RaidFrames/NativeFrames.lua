@@ -1,6 +1,16 @@
 -- One reversible lease owner for Blizzard's raid/party containers.
 -- Visibility controls the existing performance policy; clipping keeps the
 -- alternative host logically visible without touching any stock child state.
+--
+-- Battleground Targets Forever: in battlegrounds the stock containers are no
+-- longer reparented. SetParent fires their OnShow/OnHide under this addon's
+-- taint, so every later health/range update of theirs ran tainted and threw
+-- on secret values (CompactUnitFrame oldR / maxHealth / checkedRange) until
+-- /reload. In a battleground they are instead (C methods only):
+--   * faded to alpha 0 with their members (Showcase's SetGroupFramesHidden);
+--   * dropped to the BACKGROUND strata, so our frames win the mouse;
+--   * covered by an addon-owned shield that eats clicks and mouseover.
+-- Duels keep the hidden-host lease below, unchanged.
 local _,core=...
 local module=core.modules.raidframes
 local Settings=core.facade.Settings
@@ -74,39 +84,122 @@ local function Trace(...)
     if core.DuelTrace then pcall(core.DuelTrace,...) end
 end
 
+-- Battleground lease: fade + strata + shield, no reparenting.
+local function Shield(frame)
+    local shield=CreateFrame("Frame",nil,UIParent)
+    shield:SetFrameStrata("BACKGROUND")
+    shield:SetFrameLevel(9000)
+    shield:EnableMouse(true)
+    shield:SetAllPoints(frame)
+    shield:Hide()
+    return shield
+end
+local function FadeLease(frame)
+    local ok,strata=pcall(frame.GetFrameStrata,frame)
+    if not ok or issecretvalue(strata) or type(strata)~="string" then strata=nil end
+    local held={frame=frame,strata=strata,fade=true}
+    pcall(frame.SetFrameStrata,frame,"BACKGROUND")
+    held.shield=Shield(frame)
+    held.shield:Show()
+    return held
+end
+local function FadeRelease(held)
+    if held.shield then held.shield:Hide() held.shield:ClearAllPoints() end
+    if held.strata then pcall(held.frame.SetFrameStrata,held.frame,held.strata) end
+end
+
+-- Blizzard's target/mouseover border (selectionHighlight) is declared with
+-- ignoreParentAlpha, so the container's alpha 0 never reaches it: it was left
+-- floating where the invisible stock frame sits. A post-hook (taint safe)
+-- zeroes it on every highlight update of a member of a faded container.
+local muted=setmetatable({},{__mode="k"})
+local function Leased(frame)
+    for _=1,5 do
+        if type(frame)~="table" or type(frame.GetParent)~="function" then return false end
+        local ok,parent=pcall(frame.GetParent,frame)
+        if not ok then return false end
+        for _,held in pairs(Native.leases) do
+            if held.fade and held.frame==parent then return true end
+        end
+        frame=parent
+    end
+    return false
+end
+local function Mute(frame)
+    local highlight=type(frame)=="table" and frame.selectionHighlight
+    if type(highlight)~="table" then return end
+    if Native.hidden and Leased(frame) then
+        muted[highlight]=true
+        pcall(highlight.SetAlpha,highlight,0)
+    elseif muted[highlight] then
+        muted[highlight]=nil
+        pcall(highlight.SetAlpha,highlight,1)
+    end
+end
+local hookedHighlight
+local function HookHighlight()
+    if hookedHighlight or type(CompactUnitFrame_UpdateSelectionHighlight)~="function" then return end
+    hookedHighlight=true
+    hooksecurefunc("CompactUnitFrame_UpdateSelectionHighlight",Mute)
+end
+HookHighlight()
+
+local function MuteNow(on)
+    HookHighlight()
+    local scan={}
+    for index=1,40 do scan[#scan+1]=_G["CompactRaidFrame"..index] end
+    for group=1,8 do for index=1,5 do scan[#scan+1]=_G["CompactRaidGroup"..group.."Member"..index] end end
+    for index=1,5 do scan[#scan+1]=_G["CompactPartyFrameMember"..index] end
+    for _,frame in ipairs(scan) do pcall(Mute,frame) end
+    if not on then
+        for highlight in pairs(muted) do pcall(highlight.SetAlpha,highlight,1) end
+        wipe(muted)
+    end
+end
+
+-- Duel lease returned: the original hand-back, unchanged.
+function Native:ReturnHost(held,key,intent)
+    held.frame:SetParent(held.parent)
+    RestorePoints(held.frame,held.points)
+    local frame,points,was=held.frame,held.points,held.duel
+    if was then Trace("native %s returned at %s", key, Where(frame)) end
+    -- The stock layout may run once more on its next frames.
+    for _,delay in ipairs({0,0.2,1}) do
+        C_Timer.After(delay,function()
+            if self.leases[key] then return end
+            RestorePoints(frame,points)
+            if was and delay==1 then Trace("native %s after 1s at %s", key, Where(frame)) end
+        end)
+    end
+    return self.intent==intent
+end
+
 function Native:Update(enabled)
     assert(not InCombatLockdown(),"BlitzFramesTwoForever: native frame handover requires out of combat")
     -- Battleground Targets Forever: in a duel the stock containers go to the
-    -- hidden host exactly as in a battleground (so nothing of theirs shows,
-    -- other addons' pieces included); the fade also covers icons pinned to
-    -- them from outside (MiniAuras). Returning them, only their anchors are
-    -- put back: calling the stock layout from here tainted the stock unit
-    -- frames (secret-value errors in CompactUnitFrame), so it is never called.
+    -- hidden host (so nothing of theirs shows, other addons' pieces included);
+    -- the fade also covers icons pinned to them from outside (MiniAuras).
+    -- Returning them, only their anchors are put back: calling the stock
+    -- layout from here tainted the stock unit frames, so it is never called.
+    -- In a battleground they are faded in place instead (see the top).
     local duel=enabled and core.duelActive and module.Layout:SizeProfile()=="duel"
+    local fade=enabled and not duel
     self:SetDuelFade(duel)
     local intent={};self.intent=intent
     local frames={{key="raid",frame=CompactRaidFrameContainer},
         {key="party",frame=PartyFrame or CompactPartyFrame}}
     for _,item in ipairs(frames) do
         local held=self.leases[item.key]
-        if held and (not enabled or item.frame and item.frame~=held.frame) then
+        if held and (not enabled or item.frame and item.frame~=held.frame
+                or (held.fade and not fade) or (not held.fade and fade)) then
             self.leases[item.key]=nil
-            held.frame:SetParent(held.parent)
-            RestorePoints(held.frame,held.points)
-            local frame,points,key,was=held.frame,held.points,item.key,held.duel
-            if was then Trace("native %s returned at %s", key, Where(frame)) end
-            -- The stock layout may run once more on its next frames.
-            for _,delay in ipairs({0,0.2,1}) do
-                C_Timer.After(delay,function()
-                    if self.leases[key] then return end
-                    RestorePoints(frame,points)
-                    if was and delay==1 then Trace("native %s after 1s at %s", key, Where(frame)) end
-                end)
-            end
-            if self.intent~=intent then return false end
+            if held.fade then FadeRelease(held)
+            elseif not self:ReturnHost(held,item.key,intent) then return false end
             held=nil
         end
-        if enabled and item.frame then
+        if fade and item.frame and not held then
+            self.leases[item.key]=FadeLease(item.frame)
+        elseif duel and item.frame then
             if not held then
                 held={frame=item.frame,parent=item.frame:GetParent(),points=SavePoints(item.frame),duel=duel}
                 if duel then Trace("native %s leased at %s", item.key, Where(item.frame)) end
@@ -130,5 +223,13 @@ function Native:Update(enabled)
             end
         end
     end
+    -- Battleground fade: our own flag, so the duel fade above is left alone.
+    local wasHidden=self.hidden
+    self.hidden=fade and true or nil
+    if module.SetGroupFramesHidden then
+        if self.hidden then module.SetGroupFramesHidden(true)
+        elseif wasHidden and not self.duelFaded then module.SetGroupFramesHidden(false) end
+    end
+    if self.hidden or wasHidden then MuteNow(self.hidden==true) end
     return true
 end

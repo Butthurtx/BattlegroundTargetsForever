@@ -46,6 +46,8 @@ local function Paint(record,entry,surface)
         if not issecretvalue(role)then
             if role==nil then return Hide(texture,Current)end
             assert(type(role)=='number','BlitzFramesTwo Beta: invalid native scoreboard role')
+            -- BTF: 0 (no role) or any other value has no sprite cell.
+            if role~=2 and role~=4 and role~=8 then return Hide(texture,Current)end
         end
         if not texture then
             texture=entry.statusHost:CreateTexture(nil,'OVERLAY',nil,7);unpublished=texture

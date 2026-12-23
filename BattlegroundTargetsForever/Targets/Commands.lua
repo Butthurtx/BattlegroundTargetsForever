@@ -427,7 +427,10 @@ local function FlushBody()
 end
 Flush=function()
     if flushing or not Pending()or InCombatLockdown()then return end
-    flushing=true;FlushBody();flushing=false
+    flushing=true
+    local ok,err=pcall(FlushBody)
+    flushing=false
+    if not ok then geterrorhandler()(err) end
 
 end
 frame:RegisterEvent('PLAYER_REGEN_ENABLED')
